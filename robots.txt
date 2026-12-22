@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gsimon-ops.github.io/samsonite-alliance-repairability/sitemap.xml
